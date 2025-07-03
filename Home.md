@@ -10,18 +10,18 @@ This documentation follows the **[arc42](https://arc42.org/)** methodology — a
 
 | Page Title | Purpose |
 |------------|---------|
-| [1. Introduction and Goals](01.-Introduction-and-Goals) | Describes the purpose of the app, the main features, and core quality goals driving the architecture. |
-| [2. Architecture Constraints](02.-Architecture-Constraints) | Lists technical, organizational, and environmental constraints that shape design decisions. |
-| [3. Context and Scope](03.-Context-&-Scope) | Outlines business and technical context — what the system does and how it interacts with users and infrastructure. |
-| [4. Solution Strategy](04.-Solution-Strategy) | Summarizes key architectural approaches used to meet the project’s quality requirements. |
-| [5. Building Block View](05.-Building-Block-View) | Breaks down the system into logical components (screens, services, data models) and their relationships. |
-| [6. Runtime View](06.-Runtime-View) | Provides step-by-step runtime scenarios (e.g., app startup, data loading, error handling). |
-| [7. Deployment View](7.-Deployment-View) | Explains how the app runs across environments (iOS, Android, Web) and backend services (Firebase). |
-| [8. Crosscutting Concepts](08.-Crosscutting-Concepts) | Covers principles applied across the system, such as state management, JSON modeling, and error handling. |
-| [9. Architecture Decisions](09.-Architecture-Decisions) | Logs major technical decisions, their rationale, and consequences (ADR-style). |
-| [10. Quality Requirements](10.-Quality-Requirements) | Lists detailed quality scenarios for usability, performance, reliability, maintainability, and security. |
-| [11. Technical Risks and Debt](11.-Technical-Risks-and-Technical-Debt) | Identifies current risks and potential areas for future technical improvement. |
-| [12. Glossary](12.-Glossary) | Defines key terms, acronyms, and concepts relevant to understanding the architecture. |
+| [Introduction and Goals](01.-Introduction-and-Goals) | Describes the purpose of the app, the main features, and core quality goals driving the architecture. |
+| [Architecture Constraints](02.-Architecture-Constraints) | Lists technical, organizational, and environmental constraints that shape design decisions. |
+| [Context and Scope](03.-Context-&-Scope) | Outlines business and technical context — what the system does and how it interacts with users and infrastructure. |
+| [Solution Strategy](04.-Solution-Strategy) | Summarizes key architectural approaches used to meet the project’s quality requirements. |
+| [Building Block View](05.-Building-Block-View) | Breaks down the system into logical components (screens, services, data models) and their relationships. |
+| [Runtime View](06.-Runtime-View) | Provides step-by-step runtime scenarios (e.g., app startup, data loading, error handling). |
+| [Deployment View](7.-Deployment-View) | Explains how the app runs across environments (iOS, Android, Web) and backend services (Firebase). |
+| [Crosscutting Concepts](08.-Crosscutting-Concepts) | Covers principles applied across the system, such as state management, JSON modeling, and error handling. |
+| [Architecture Decisions](09.-Architecture-Decisions) | Logs major technical decisions, their rationale, and consequences (ADR-style). |
+| [Quality Requirements](10.-Quality-Requirements) | Lists detailed quality scenarios for usability, performance, reliability, maintainability, and security. |
+| [Technical Risks and Debt](11.-Technical-Risks-and-Technical-Debt) | Identifies current risks and potential areas for future technical improvement. |
+| [Glossary](12.-Glossary) | Defines key terms, acronyms, and concepts relevant to understanding the architecture. |
 
 ## How to Use This Documentation
 
